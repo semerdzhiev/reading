@@ -240,3 +240,15 @@ https://gist.github.com/shafik/848ae25ee209f698763cffee272a58f8[What is the Stri
 https://randomascii.wordpress.com/2012/02/25/comparing-floating-point-numbers-2012-edition/[Comparing Floating Point Numbers, 2012 Edition] | Bruce Dawson
 
 https://bitbashing.io/comparing-floats.html[Comparing Floating-Point Numbers Is Tricky] | Bit Bashing
+
+== Type Erasure
+
+https://davekilian.com/cpp-type-erasure.html[C++ 'Type Erasure' Explained] | Dave Kilian
+
+https://akrzemi1.wordpress.com/2013/11/18/type-erasure-part-i/[Type erasure — Part I] | Andrzej Krzemieński
+
+https://akrzemi1.wordpress.com/2013/12/06/type-erasure-part-ii/[Type erasure — Part II] | Andrzej Krzemieński
+
+https://akrzemi1.wordpress.com/2013/12/11/type-erasure-part-iii/[Type erasure — Part III] | Andrzej Krzemieński
+
+https://akrzemi1.wordpress.com/2014/01/13/type-erasure-part-iv/[Type erasure — Part IV] | Andrzej Krzemieński
